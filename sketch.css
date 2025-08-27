@@ -1,0 +1,18 @@
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#container{
+    height: 720px;
+    width: 720px;
+    border: solid;
+    display: flex;
+    flex-wrap: wrap;
+}
+.square{
+    border: solid;
+    width: 45px;
+    height: 45px;
+    box-sizing: border-box;
+}
